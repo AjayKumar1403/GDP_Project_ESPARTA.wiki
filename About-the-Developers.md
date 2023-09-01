@@ -12,3 +12,14 @@ GitHub Username: AjayKumar1403
   * React JS
   * Node JS
 
+
+GitHub Username: ManojThella
+
+[GitHub profile](https://github.com/ManojThella)
+
+* Strengths
+  * HTML
+  * CSS
+  * Java
+  * MySql
+
