@@ -46,3 +46,17 @@ GitHub Username: Sailajalakkakula
   * JavaScript
   * API Testing
   * UI Automation.
+
+GitHub Username: SahithiKasarapu
+
+[GitHub profile](https://github.com/SahithiKasarapu)
+
+* Strengths
+  * C#
+  * ASP.NET
+  * MVC
+  * JavaScript
+  * HTML
+  * CSS
+  * jQuery
+  * Data structures
