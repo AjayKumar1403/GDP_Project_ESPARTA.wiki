@@ -36,4 +36,13 @@ GitHub Username: Varshakalva
   * SQL
   * Tableau
 
+GitHub Username: Sailajalakkakula
 
+[GitHub profile](https://github.com/sailajalakkakula)
+
+* Strengths
+  * HTML
+  * CSS
+  * JavaScript
+  * API Testing
+  * UI Automation.
