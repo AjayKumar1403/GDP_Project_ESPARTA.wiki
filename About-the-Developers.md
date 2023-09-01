@@ -60,3 +60,17 @@ GitHub Username: SahithiKasarapu
   * CSS
   * jQuery
   * Data structures
+
+GitHub Username: Sai-1305
+
+[GitHub profile](https://github.com/Sai-1305)
+
+* Strengths
+  * Java
+  * Python
+  * MySQL
+  * PHP
+  * HTML
+  * CSS
+  * Functional Testing
+  * UI Testing
