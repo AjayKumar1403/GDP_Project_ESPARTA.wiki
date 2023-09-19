@@ -1,4 +1,4 @@
-Creating a functional requirements for ESPARTA, a web-based platform include connecting artists and buyers, is a crucial step in the software development process. Here is an initial list of functional requirements, organized based on their importance and urgency for the project:
+Functional requirements for ESPARTA, a web-based platform include connecting artists and buyers, is a crucial step in the software development process. Here is an initial list of functional requirements, organized based on their importance and urgency for the project:
 
 **Mandatory Functional Requirements (SHALL):**
 
