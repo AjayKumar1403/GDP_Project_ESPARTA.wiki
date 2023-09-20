@@ -1,6 +1,6 @@
 Functional requirements for ESPARTA, a web-based platform include connecting artists and buyers, is a crucial step in the software development process. Here is an initial list of functional requirements, organized based on their importance and urgency for the project:
 
-**Mandatory Functional Requirements (SHALL):**
+**Mandatory Functional Requirements (MUST):**
 
 1. The system SHALL allow artists to register for an account.
 2. The system SHALL allow buyers to register for an account.
@@ -15,7 +15,7 @@ Functional requirements for ESPARTA, a web-based platform include connecting art
 11. The system SHALL have a reporting mechanism for inappropriate content and user behavior.
 12. The system SHALL store user data securely and handle user privacy in compliance with applicable data protection laws.
 
-**Recommended Functional Requirements (SHOULD):**
+**Recommended Functional Requirements (RECOMMENDED):**
 
 13. The system SHOULD support social media integration for sharing artwork and artist profiles.
 14. The system SHOULD implement an automated image compression system to optimize artwork uploads.
@@ -34,7 +34,7 @@ Functional requirements for ESPARTA, a web-based platform include connecting art
 24. The system MAY integrate with third-party shipping services for artwork delivery.
 25. The system MAY offer an offline mode for users to browse and save artwork without an internet connection.
 
-**Negative Functional Requirements (SHALL NOT):**
+**Negative Functional Requirements (SHOULD NOT):**
 
 26. The system SHALL NOT store user passwords in plain text in the database.
 27. The system SHALL NOT allow users to post explicit or offensive content.
