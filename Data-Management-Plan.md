@@ -80,6 +80,11 @@ ER diagrams are typically associated with relational databases, and MongoDB, bei
    - Data Storage: Capture user feedback and ratings, associating them with the respective artwork or artist.
 
 
+
+![esparta-erd](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/123030130/f504a906-96db-4455-adb0-fba154c58fed)
+
+
+
 The data of the entities, as entered in our .json files would be as follows:
 
 1. *Artists:*
