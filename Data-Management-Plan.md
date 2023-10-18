@@ -81,7 +81,7 @@ ER diagrams are typically associated with relational databases, and MongoDB, bei
 
 
 
-![esparta-erd](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/123030130/f504a906-96db-4455-adb0-fba154c58fed)
+![ER diagram](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/blob/main/assets/ER%20diagram.jpg)
 
 
 
