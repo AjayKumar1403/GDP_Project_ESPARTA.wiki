@@ -40,7 +40,11 @@ It outlines the essential features and capabilities the system must possess to m
 
 **Deprecated Features**
 1.The system SHALL notify users of important events (e.g., new messages, order updates).
+
 2.The system SHALL have a reporting mechanism for inappropriate content and user behavior.
+
 3.The system SHOULD support social media integration for sharing artwork and artist profiles.
+
 4.The system SHOULD offer a recommendation system to suggest artwork based on user preferences and purchase history.
+
 5.The system SHOULD allow users to customize their notification preferences.
