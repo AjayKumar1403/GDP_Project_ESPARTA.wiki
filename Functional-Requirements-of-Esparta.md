@@ -38,10 +38,3 @@ Functional requirements for ESPARTA, a web-based platform include connecting art
 This list of functional requirements provides a foundation for the development of ESPARTA. 
 It outlines the essential features and capabilities the system must possess to meet the core needs of artists and buyers. Additionally, it suggests recommended and optional features that can enhance the user experience and make the platform more competitive  in the art marketplace. Negative requirements are included to ensure security and ethical use of the platform.
 
-**Deprecated Features**
-
-1. The system SHALL notify users of important events (e.g., new messages, order updates).
-2. The system SHALL have a reporting mechanism for inappropriate content and user behavior.
-3. The system SHOULD support social media integration for sharing artwork and artist profiles.
-4. The system SHOULD offer a recommendation system to suggest artwork based on user preferences and purchase history.
-5. The system SHOULD allow users to customize their notification preferences.
