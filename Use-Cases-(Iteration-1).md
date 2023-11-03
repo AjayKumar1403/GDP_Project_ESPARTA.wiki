@@ -19,7 +19,8 @@
   2. System validates the input data.
   3. System creates a new buyer profile.
   
-- *Output:* Confirmation of successful registration.
+- *Output:* Confirmation of successful registration. If the credentials did not match the requirement like password length then user will be asked to try again.
+
 
 > *Use Case 3: User Login*
 
@@ -29,7 +30,7 @@
   1. User provides their email and password.
   2. System validates the credentials.
   
-- *Output:* Successful login, granting access to user's profile and features.
+- *Output:* Successful login, granting access to user's profile and features. If the credentials did not match then user will be asked to try again.
 
 > *Use Case 4: Artwork Upload*
 
@@ -41,7 +42,7 @@
   3. User provides artwork details (title, description, price, genre).
   4. System validates and associates the details with the uploaded images.
   
-- *Output:* Uploaded artwork displayed on the artist's profile.
+- *Output:* Uploaded artwork displayed on the artist's profile. If there is any error in uploading the artwork then it will be presented the artist by showing an error page.
 
 > *Use Case 5: Search for Artwork*
 
@@ -51,7 +52,7 @@
   1. User enters search keywords or selects filters (e.g., genre, price).
   2. System processes the search query.
   
-- *Output:* A list of artwork matching the search criteria is displayed.
+- *Output:* A list of artwork matching the search criteria is displayed. If the results are not found then a toast or a pop will be shown with an appropriate error message.
 
 > *Use Case 6: Add Artwork to Cart*
 
@@ -71,6 +72,8 @@
   1. User reviews the items in the shopping cart.
   2. User proceeds to checkout and provides payment information.
   3. System processes the payment and updates the order status.
+
+- Output: If the payment is processed perfectly then a conformation is sent to the user.
 
 > *Use Case 8: Order Management*
 
