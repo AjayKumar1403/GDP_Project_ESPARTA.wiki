@@ -10,17 +10,20 @@ The data to be stored in ESPARTA includes information about artists, buyers, art
    - Artist ID
    - Name
    - Email
+   - Image
    - Password (hashed)
-   - Profile information
+   - Address
    - Artwork uploaded by the artist
 
-2. *Buyers:*
-   - Buyer ID
+2. *Customers:*
+   - Customer ID
    - Name
    - Email
+   - Image
    - Password (hashed)
-   - Profile information
    - Purchased artworks
+   - Address
+  
 
 3. *Artwork:*
    - Artwork ID
@@ -31,6 +34,7 @@ The data to be stored in ESPARTA includes information about artists, buyers, art
    - Genre
    - Image URL(s)
    - Upload date
+   
 
 4. *Transactions:*
    - Transaction ID
@@ -198,6 +202,112 @@ We shall use the artwork.json file, with the sample contents:
 ```
 [
     {
+        "artistId": "avafarris88",
+        "name": "Ava Farris",
+        "email": "ava.farris@example.com",
+        "password": "******",
+        "image" : "img1",
+        "artworks": [
+            {
+                "artworkId": "A1",
+                "title": "Abstract Dreams",
+                "description": "Vivid colors in an abstract composition",
+                "price": 500.00,
+                "genre": "Abstract",
+                "imageUrl": "https://wallpapercave.com/w/wp10535018",
+                "uploadDate": "2023-09-01"
+            },
+            {
+                "artworkId": "A2",
+                "title": "Flower",
+                "description": "Cute flower",
+                "price": 200.00,
+                "genre": "Vibrant",
+                "imageUrl": "https://wallpapercave.com/w/wp3530906",
+                "uploadDate": "2023-10-15"
+            }
+        ]
+    },
+    {
+        "artistId": "dureso",
+        "name": "Jamie Wu",
+        "email": "wu.jamie@example.com",
+        "password": "******",
+        "image" : "img2",
+        "artworks": [
+            {
+                "artworkId": "A3",
+                "title": "Scenary",
+                "description": "Village scenery digital art wallpaper",
+                "price": 1000.00,
+                "genre": "Landscape",
+                "imageUrl": "https://wallpapercave.com/w/wp7998901",
+                "uploadDate": "2022-08-09"
+            }
+        ]
+    },
+    {
+        "artistId": "paganjedi",
+        "name": "Pagan Jedi",
+        "email": "jedi.pagan@example.com",
+        "password": "******",
+        "image" : "img3",
+        "artworks": [
+            {
+                "artworkId": "A4",
+                "title": "Lake and trees",
+                "description": "Scenery painting wallpaper",
+                "price": 1250.00,
+                "genre": "Landscape",
+                "imageUrl": "https://wallpapercave.com/w/wp11930665",
+                "uploadDate": "2023-01-24"
+            }
+        ]
+    },
+    {
+        "artistId": "welb25",
+        "name": "Adam Zu",
+        "email": "zu.adam@example.com",
+        "password": "******",
+        "image" : "img4",
+        "artworks": [
+            {
+                "artworkId": "A5",
+                "title": "Village",
+                "description": "Aesthetic landscape",
+                "price": 350.00,
+                "genre": "Vibrant",
+                "imageUrl": "https://wallpapercave.com/w/wp9817271",
+                "uploadDate": "2023-02-28"
+            }
+        ]
+    },
+    {
+        "artistId": "sumitjha",
+        "name": "Sumit Jha",
+        "email": "sumit.0923@example.com",
+        "password": "******",
+		"image" : "img5",
+        "artworks": [
+            {
+                "artworkId": "A6",
+                "title": "Green Hills",
+                "description": "Landscape art",
+                "price": 480.00,
+                "genre": "Landscape",
+                "imageUrl": "https://wallpapercave.com/w/wp7925391",
+                "uploadDate": "2023-05-13"
+            }
+        ]
+    }
+]
+```
+
+2. *Artwork:*
+We shall use the artwork.json file, with the sample contents:
+```
+[
+    {
         "artworkId": "A1",
         "artistId": "avafarris88",
         "title": "Abstract Butterfly",
@@ -272,16 +382,16 @@ We shall use the artwork.json file, with the sample contents:
 ]
 ```
 
-3. *Buyers:*
+3. *Customers:*
 We shall use the buyer.json file, with the sample contents:
 ```
 [
     {
-        "buyerId": "789012",
+        "customerID": "789012",
         "name": "Shawn Mendes",
         "email": "mendes.shawn@example.com",
         "password": "******",
-        "profileInfo": "Art lover and collector",
+        "image" : "img1",
         "purchasedArtworks": [
             {
                 "artworkId": "A1",
@@ -294,11 +404,11 @@ We shall use the buyer.json file, with the sample contents:
         ]
     },
     {
-        "buyerId": "794356",
+        "customerID": "794356",
         "name": "Rohit Sharma",
         "email": "sharma.rohit@example.com",
         "password": "******",
-        "profileInfo": "An individual who can be touched by art",
+        "image" : "img2",
         "purchasedArtworks": [
             {
                 "artworkId": "A2",
@@ -307,11 +417,11 @@ We shall use the buyer.json file, with the sample contents:
         ]
     },
     {
-        "buyerId": "193876",
+        "customerID": "193876",
         "name": "Virat Kohli",
         "email": "kohli.virat@example.com",
         "password": "******",
-        "profileInfo": "An art admirer with deep connection with village",
+        "image" : "img3",
         "purchasedArtworks": [
             {
                 "artworkId": "A3",
@@ -328,7 +438,7 @@ We shall use the transaction.json file, with the sample contents:
 [
     {
         "transactionId": "T123",
-        "buyerId": "789012",
+        "customerID": "789012",
         "artworkId": "A1",
         "purchaseDate": "2023-09-03",
         "paymentDetails": {
@@ -339,7 +449,7 @@ We shall use the transaction.json file, with the sample contents:
     },
     {
         "transactionId": "T001",
-        "buyerId": "794356",
+        "customerID": "794356",
         "artworkId": "A2",
         "purchaseDate": "2023-10-17",
         "paymentDetails": {
@@ -350,7 +460,7 @@ We shall use the transaction.json file, with the sample contents:
     },
     {
         "transactionId": "T052",
-        "buyerId": "789012",
+        "customerID": "789012",
         "artworkId": "A4",
         "purchaseDate": "2023-01-26",
         "paymentDetails": {
@@ -361,7 +471,7 @@ We shall use the transaction.json file, with the sample contents:
     },
     {
         "transactionId": "T024",
-        "buyerId": "193876",
+        "customerID": "193876",
         "artworkId": "A3",
         "purchaseDate": "2022-08-11",
         "paymentDetails": {
@@ -372,3 +482,5 @@ We shall use the transaction.json file, with the sample contents:
     }
 ]
 ```
+
+
