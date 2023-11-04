@@ -95,5 +95,16 @@
   
 - *Output:* Message sent to the artist.
 
+> *Use Case 10:  User- Tracking System*
+
+- *Goal:* As the order is delivered to the buyer, the customer would be able to receive the notifications and track their shipping status and expected dates of delivery.
+- *Interactions:*
+  1. The buyer has purchased the artwork.
+  2. The artwork has been processed with accurate transaction works and updated to the log.
+  3. The notifications are hence sent to the buyer and the shipping status can be tracked on this page.
+
+- *Output:* Delivery status and updates are tracked.
+
+
 
 These use cases represent some of the fundamental interactions that users will have with the ESPARTA platform. You can create use case diagrams for these scenarios and expand on them based on your specific project requirements.
