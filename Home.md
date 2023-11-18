@@ -1,7 +1,6 @@
 # GDP_Project_ESPARTA
 A webstore for art collections which can be posted by artists and bought by guests
 
-
 ### Project Information
 [Project Charter -(Iteration-1)](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Project-Charter-(Iteration-1))
 
@@ -9,7 +8,7 @@ A webstore for art collections which can be posted by artists and bought by gues
 
 ### Design
 
-[Usecases - (Iteration-1)](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Use-Cases-(Iteration-2))
+[Usecases - (Iteration-1)](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Use-Cases-(Iteration-1))
 
 [Functional Requirements](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Functional-Requirements-of-Esparta)
 
@@ -27,4 +26,3 @@ A webstore for art collections which can be posted by artists and bought by gues
 ### Development
 
 [About ESPARTA ](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/ESPARTA)
-
