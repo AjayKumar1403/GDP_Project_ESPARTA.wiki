@@ -26,10 +26,11 @@ Updates about Esparta
 **  Improving UI of the website
 ** Home page and welcome page need to be different
 ** About developers page needs to be removed.
+** Connecting website to the database.
 
-* Decision: Improving the User Experience of the website and in our current project at that time, the home page and welcome page are same, but the client needs a different page for each of them .As the project is regarding art gallery, so web developer information is not necessary.
+* Decision: Improving the User Experience of the website and in our current project at that time, the home page and welcome page are same, but the client needs a different page for each of them .As the project is regarding art gallery, so web developer information is not necessary. As we are still working on the frontend part, the database connection is still on hold.
 
-* Next Steps: Working on the UI part of the website. Planning to add welcome page according to the client requirements and adding new pages like Whatsnew. Deleting the about developer page.
+* Next Steps: Working on the UI part of the website. Planning to add welcome page according to the client requirements and adding new pages like Whatsnew. Deleting the about developer page. creating an non relational database and integrating the website with the database.
 
 Meeting Adjourned at 10:00 AM.
 
