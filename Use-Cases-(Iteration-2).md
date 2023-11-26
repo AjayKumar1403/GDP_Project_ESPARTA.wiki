@@ -97,7 +97,7 @@
 
 > *Use Case 10:  User- Tracking System*
 
-- *Goal:* As the order is delivered to the buyer, the customer would be able to receive the notifications and track their shipping status and expected dates of delivery.
+- *Goal:* As the order is delivered to the customer, the customer would be able to receive the notifications and track their shipping status and expected dates of delivery.
 - *Interactions:*
   1. The buyer has purchased the artwork.
   2. The artwork has been processed with accurate transaction works and updated to the log.
