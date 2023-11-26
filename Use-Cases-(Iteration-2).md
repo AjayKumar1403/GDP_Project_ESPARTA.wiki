@@ -46,7 +46,7 @@
 
 > *Use Case 5: Search for Artwork*
 
-- *Goal:* As a buyer user, I want to search for artwork on ESPARTA based on various criteria.
+- *Goal:* As a customer user, I want to search for artwork on ESPARTA based on various criteria.
 
 - *Interactions:*
   1. User enters search keywords or selects filters (e.g., genre, price).
@@ -77,7 +77,7 @@
 
 > *Use Case 8: Order Management*
 
-- *Goal:* As a buyer user, I want to manage the orders of artwork in my history.
+- *Goal:* As a customer user, I want to manage the orders of artwork in my history.
 
 - *Interactions:*
   1. User can view the items he purchased previously.
@@ -86,7 +86,7 @@
 
 > *Use Case 9: Messaging Artists*
 
-- *Goal:* As a user (artist or buyer), I want to send messages to artists for inquiries or negotiations.
+- *Goal:* As a user (artist or customer), I want to send messages to artists for inquiries or negotiations.
 
 - *Interactions:*
   1. User selects an artist to message.
