@@ -18,12 +18,12 @@
 
 | Student  | Task     | Verification |
 |----------|----------|----------|
-| Ajay    | Design login API endpoints.   | Implemented code in vscode and pushed it to git  | 
-| Varsha    | Implement user authentication logic.   | Implemented code in vscode and pushed it to git  |
-| Sahithi    | Create database schemas (User and Product) for user data   | Implemented code in vscode and pushed it to git   |
+| Ajay    | Design register API endpoints   | Implemented code in vscode and pushed it to git  | 
+| Varsha    | Implement user authentication logic   | Implemented code in vscode and pushed it to git  |
+| Sahithi    | Create database schemas  for orders   | Implemented code in vscode and pushed it to git   |
 | Sailaja   | Integrate JWT  for secure authentication.   | Implemented code in vscode and pushed it to git| 
-| Vishnu  | Implement error handling and validation for login and register requests.   | Implemented code in vscode and pushed it to git   |
-| Manoj    |  Design  register API endpoints.   | Implemented code in vscode and pushed it to git   |
+| Vishnu  | Implement user update route  | Implemented code in vscode and pushed it to git   |
+| Manoj    |  Implement delete route in user API endpoints   | Implemented code in vscode and pushed it to git   |
 
 •	**A concrete plan for demonstrating that every task has been completed.**
 
