@@ -4,7 +4,7 @@
 
 
 
-| Student  | Task     | Verification |
+| Student  | Task     | Status |
 |----------|----------|----------|
 | Ajay    | Design register API endpoints   | Completed  | 
 | Varsha    | Implement user authentication logic   | Completed  |
