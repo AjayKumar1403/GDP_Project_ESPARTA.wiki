@@ -23,12 +23,12 @@
 
 | Student  | Task     | Verification |
 |----------|----------|----------|
-| Ajay    | Design register API endpoints   | Implemented code in vscode and pushed it to git  | 
-| Varsha    | Implement user authentication logic   | Implemented code in vscode and pushed it to git  |
-| Sahithi    | Create database schemas  for orders   | Implemented code in vscode and pushed it to git   |
-| Sailaja   | Integrate JWT  for secure authentication.   | Implemented code in vscode and pushed it to git| 
-| Vishnu  | Implement user update route  | Implemented code in vscode and pushed it to git   |
-| Manoj    |  Implement delete route in user API endpoints   | Implemented code in vscode and pushed it to git   |
+| Ajay    | Implement Shopping Cart Functionality  | Develop the system to enable buyers to add artwork to their shopping cart, ensuring smooth additions and the ability to adjust quantities as needed.  | 
+| Varsha    | Enhance Cart Interaction   | Implement features for increasing and decreasing the quantity of items in the shopping cart, providing users with flexible control over their selected artworks.  |
+| Sahithi    | Display Artwork Information in Cart  | Design and implement a feature to display relevant information about the images added to the shopping cart, ensuring buyers have a clear understanding of the artworks they intend to purchase.   |
+| Sailaja   | Enable Artwork Upload for Artists   | Develop a module that allows artists to upload images of their artwork, ensuring a user-friendly interface and support for various image formats.| 
+| Vishnu  | Implement Comprehensive Search Functionality  | Develop a robust search feature, enabling users to find artwork based on diverse criteria such as artist name, genre, and price, providing a versatile and comprehensive search experience   |
+| Manoj    |  Secure Online Payment Integration  | Integrate a secure online payment system to facilitate safe and reliable transactions for purchased artwork, ensuring compliance with industry standards for security and data protection.   |
 
 
 
