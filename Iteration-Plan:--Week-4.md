@@ -4,14 +4,14 @@
 
 
 
-| Student | Task                               | Verification                                         |
-|---------|------------------------------------|------------------------------------------------------|
-| Ajay    | Design register API endpoints      | Reviewed and approved design documentation.          |
-| Varsha  | Implement user authentication logic | Unit tests passed and functionality verified.       |
-| Sahithi | Create database schemas for orders | Database schemas successfully deployed.              |
-| Sailaja | Integrate JWT for secure authentication | JWT integration tested and verified.         |
-| Vishnu  | Implement user update route       | Update route functionality verified with test cases. |
-| Manoj   | Implement delete route in user API endpoints | Delete route tested and confirmed operational.  |
+| Student  | Task     | Verification |
+|----------|----------|----------|
+| Ajay    | Design register API endpoints   | Completed  | 
+| Varsha    | Implement user authentication logic   | Completed  |
+| Sahithi    | Create database schemas  for orders   | Completed  |
+| Sailaja   | Integrate JWT  for secure authentication.   | Completed| 
+| Vishnu  | Implement user update route  | Completed   |
+| Manoj    |  Implement delete route in user API endpoints   | Completed   |
 
 
 •	**Which tasks from the previous iteration plan will you move to this current plan?**
