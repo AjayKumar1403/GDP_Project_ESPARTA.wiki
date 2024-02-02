@@ -5,18 +5,18 @@
 
 | Student  | Task     | Status |
 |----------|----------|----------|
-| Ajay    | Implement Shopping Cart Functionality  | Develop the system to enable buyers to add artwork to their shopping cart, ensuring smooth additions and the ability to adjust quantities as needed.  | 
-| Varsha    | Enhance Cart Interaction   | Implement features for increasing and decreasing the quantity of items in the shopping cart, providing users with flexible control over their selected artworks.  |
-| Sahithi    | Display Artwork Information in Cart  | Design and implement a feature to display relevant information about the images added to the shopping cart, ensuring buyers have a clear understanding of the artworks they intend to purchase.   |
-| Sailaja   | Enable Artwork Upload for Artists   | Develop a module that allows artists to upload images of their artwork, ensuring a user-friendly interface and support for various image formats.| 
-| Vishnu  | Implement Comprehensive Search Functionality  | Develop a robust search feature, enabling users to find artwork based on diverse criteria such as artist name, genre, and price, providing a versatile and comprehensive search experience   |
-| Manoj    |  Secure Online Payment Integration  | Integrate a secure online payment system to facilitate safe and reliable transactions for purchased artwork, ensuring compliance with industry standards for security and data protection.   |
+| Ajay    | Implement Shopping Cart Functionality  | Completed  | 
+| Varsha    | Enhance Cart Interaction   | Completed  |
+| Sahithi    | Display Artwork Information in Cart  | Completed   |
+| Sailaja   | Enable Artwork Upload for Artists   | Pending | 
+| Vishnu  | Implement Comprehensive Search Functionality  | Pending  |
+| Manoj    |  Secure Online Payment Integration  | Pending   |
 
 
 
 •	**Which tasks from the previous iteration plan will you move to this current plan?**
          
-         All tasks from the previous iteration are completed
+        Secure Online Payment Integration - We were using Stripe.js Library for online payments. We could not find the test card details 
 
 
 •     **An assignment of tasks to each group member**
