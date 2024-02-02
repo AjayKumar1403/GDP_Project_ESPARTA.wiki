@@ -45,6 +45,5 @@
 
           Demonstration through GitHub: Our  code is being pushed to the git hub with proper commits for the completed tasks. 
           The commit history, pull requests, and any discussions that took place during the development process.
-          Emphasize how the version control history reflects the completion of tasks and the evolution of the project over time.
-
+          The logic will be verified with most possible inputs.
 
