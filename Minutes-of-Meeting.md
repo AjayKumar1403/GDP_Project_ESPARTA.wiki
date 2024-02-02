@@ -6,6 +6,8 @@ The meeting agenda is regarding the updates and plan of action items on where we
 
 During the client meeting, we discussed the login and register functionalities for their platform. We explored the requirements, potential challenges, and user experience expectations. After thorough discussion, it was decided to clearly outline the steps and features for both tasks to ensure clarity and ease of use for the end users.
 
+We discussed on the user authentication and the JSON web tokens and the corresponding progress. We discussed the challenges we were facing with the jwt (JSON Web Tokens), provided that we are currently working on it.
+
 During the client meeting we discussed regarding the schemas related to user and product for the order and the progress of the work done related to the schemas. What challenges we faced during the implementation and the validations for the tasks implemented.
 
 We also discussed on how the errors are handled and the client asked how do we validate that the errors are properly handled. One such case was database connection issue. If we give wrong credentials to the database (in the env file), the server responds with the error with status code of 500. Then we are advised to consider other cases too.
