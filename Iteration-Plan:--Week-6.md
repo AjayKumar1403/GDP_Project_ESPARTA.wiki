@@ -21,12 +21,12 @@
 
 | Student  | Task     | Verification |
 |----------|----------|----------|
-| Ajay    | Update the User Interface of Navigation bar in home  | Navigation bar will be implemented in the home page with a change by adding the cart icon   | 
-| Varsha    | Update the User Interface of the Footer section with Collegas    | Footer section will be modified by adding the real-time links of the collegas page |
-| Sahithi    | Update the User Interface of the Footer section with Paintings Links | Footer section will be modified by adding the real-time links of the painting page   |
-| Sailaja   | Enable Artwork Upload for Artists   | Develop a module that allows artists to upload images of their artwork, ensuring a user-friendly interface and support for various image formats.| 
-| Vishnu  | Implement Comprehensive Search Functionality  | Develop a robust search feature, enabling users to find artwork based on diverse criteria such as artist name, genre, and price, providing a versatile and comprehensive search experience   |
-| Manoj    |  Secure Online Payment Integration  | Integrate a secure online payment system to facilitate safe and reliable transactions for purchased artwork, ensuring compliance with industry standards for security and data protection.   |
+| Ajay    | Update the 'Photography' section images into the database | Updated 'Photography' section images are available in the database.    | 
+| Varsha    | Fetching the 'Photography' section images from the database | Updated 'Photography' section images are displayed in the UI  |
+| Sahithi    | Update the 'Paintings' section images into the database | Updated 'Paintings' section images are available in the database.    |
+| Sailaja   | Fetching the 'Paintings' section images from the database  |  Updated 'Paintings' section images are displayed in the UI| 
+| Vishnu  | Update the 'Collage' section images into the database | Updated 'Collage' section images are available in the database.  |
+| Manoj    | Fetching the 'Collage' section images from the database |  Updated 'Collage' section images are displayed in the UI  |
 
 
 
@@ -35,5 +35,5 @@
 
           Demonstration through GitHub: Our  code is being pushed to the git hub with proper commits for the completed tasks. 
           The commit history, pull requests, and any discussions that took place during the development process.
-          The logic will be verified with most possible inputs.
+          The images are being displayed in the application UI.
 
