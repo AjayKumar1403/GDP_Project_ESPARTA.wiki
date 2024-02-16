@@ -21,12 +21,12 @@
 
 | Student  | Task     | Verification |
 |----------|----------|----------|
-| Ajay    | Update the 'Photography' section images into the database | Updated 'Photography' section images are available in the database.    | 
-| Varsha    | Fetching the 'Photography' section images from the database | Updated 'Photography' section images are displayed in the UI  |
-| Sahithi    | Update the 'Paintings' section images into the database | Updated 'Paintings' section images are available in the database.    |
-| Sailaja   | Fetching the 'Paintings' section images from the database  |  Updated 'Paintings' section images are displayed in the UI| 
-| Vishnu  | Update the 'Collage' section images into the database | Updated 'Collage' section images are available in the database.  |
-| Manoj    | Fetching the 'Collage' section images from the database |  Updated 'Collage' section images are displayed in the UI  |
+| Ajay    | Connect the login form to the backend API for authentication. | The login form in the frontend will be  connected to the backend API for authentication. | 
+| Varsha    | Fetch user details from the backend upon successful login. | User details will be fetched from the backend and displayed |
+| Sahithi    | Connect the backend to MongoDB for storing user details. | The backend server will be connected to MongoDB and details will be stored in the database   |
+| Sailaja   | Define models for interacting with user data in Node.js.  |  Models for interacting with user data in Node.js will be defined| 
+| Vishnu  | Create test cases to verify user login with correct credentials. | Test cases have will be created to verify user login functionality.   |
+| Manoj    | Test user dashboard integration with backend data retrieval. |  Integration testing will be conducted to ensure the user dashboard integrates seamlessly with backend data retrieval  |
 
 
 
