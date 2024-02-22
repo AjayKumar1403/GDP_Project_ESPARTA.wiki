@@ -7,13 +7,19 @@ The purpose of this document is to provide a structured approach to testing the 
 ### Summary of Goals:
 
 The goals of this test plan include:
+
 •	To validate that all functional requirements are implemented correctly.
+
 •	To ensure the software operates within specified constraints.
+
 •	To identify and resolve defects to enhance the software's quality.
 
 ### Constraints:
+
 •	Limited availability of test data.
+
 •	Time constraints for testing.
+
 •	Limited resources for testing.
 
 ### References:
@@ -45,6 +51,7 @@ https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Functional-Requirement
 •	Test session management and timeout.
 
 2.	User Profile Management:
+
 •	Verify users can update their profiles.
 
 •	Test validation of user input (e.g., email format).
@@ -52,6 +59,7 @@ https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Functional-Requirement
 •	Test handling of profile deletion.
 
 3.	Data Entry:
+
 •	Verify users can enter data accurately.
 
 •	Test validation of required fields.
