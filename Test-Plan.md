@@ -69,12 +69,14 @@ https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Functional-Requirement
 •	UI Testing: To test the user interface for usability and consistency.
 
 ### Test Deliverables:
+
 For each functional requirement, the following deliverables will be provided:
 •	Test Plan
 •	Test Cases
 •	Test Reports
 
 ### How it Will be Tested:
+
 1.	Login:
 •	Test via UI: Manually log in with valid and invalid credentials.
 •	Unit Test: Automated tests to verify login functionality.
@@ -86,6 +88,7 @@ For each functional requirement, the following deliverables will be provided:
 •	Unit Test: Automated tests to validate data entry.
 
 ### Test Cases:
+
 1.	Login:
 •	General Case: Login with valid credentials.
 •	Error Case: Login with invalid password.
@@ -95,6 +98,7 @@ For each functional requirement, the following deliverables will be provided:
 •	Error Case: Update user profile with invalid email format.
 •	Edge Case: Update user profile with maximum character limit.
 3.	Data Entry:
+
 • General Case: Enter valid data into all required fields.
 • Error Case: Enter data with invalid format or characters.
 • Edge Case: Enter data at the maximum allowed length.
