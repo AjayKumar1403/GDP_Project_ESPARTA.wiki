@@ -60,6 +60,7 @@ https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Functional-Requirement
 ### Approach:
 
 ### Tools:
+
 •	Test Management Tool: UI Testing 
 •	Automation Testing Tool: Eclipse IDE, Selenium
 
@@ -78,12 +79,17 @@ For each functional requirement, the following deliverables will be provided:
 ### How it Will be Tested:
 
 1.	Login:
+
 •	Test via UI: Manually log in with valid and invalid credentials.
 •	Unit Test: Automated tests to verify login functionality.
+
 2.	User Profile Management:
+
 •	Test via UI: Manually update user profile details.
 •	Unit Test: Automated tests to verify profile update functionality.
+
 3.	Data Entry:
+
 •	Test via UI: Manually input valid and invalid data.
 •	Unit Test: Automated tests to validate data entry.
 
