@@ -26,3 +26,7 @@ A webstore for art collections which can be posted by artists and bought by gues
 ### Development
 
 [About ESPARTA ](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/ESPARTA)
+
+### Test Plan
+
+[Test Plan ](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Test-Plan)
