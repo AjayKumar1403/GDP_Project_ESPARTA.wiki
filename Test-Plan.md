@@ -35,17 +35,27 @@ https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Functional-Requirement
 
 ### Features to be Tested:
 1.	Login:
+
 •	Verify users can log in with valid credentials.
+
 •	Test handling of incorrect passwords.
+
 •	Test handling of non-existing usernames.
+
 •	Test session management and timeout.
+
 2.	User Profile Management:
 •	Verify users can update their profiles.
+
 •	Test validation of user input (e.g., email format).
+
 •	Test handling of profile deletion.
+
 3.	Data Entry:
 •	Verify users can enter data accurately.
+
 •	Test validation of required fields.
+
 •	Test handling of invalid data entry.
 
 ### Features Not to be Tested:
