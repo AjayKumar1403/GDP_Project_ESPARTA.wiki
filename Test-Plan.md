@@ -101,4 +101,5 @@ For each functional requirement, the following deliverables will be provided:
 
 ### Pass/Fail Criteria:
 • Unit Tests: Pass if all automated tests pass without errors.
+
 • Other Tests: Pass if all test cases execute successfully without any critical defects.
