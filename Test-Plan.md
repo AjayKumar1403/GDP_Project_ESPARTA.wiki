@@ -66,6 +66,7 @@ https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Functional-Requirement
 •	Automation Testing Tool: Eclipse IDE, Selenium
 
 ### Methods:
+
 •	Unit Testing: To test individual units or components.
 
 •	Black Box Testing: To test the functionality of the system without knowing its internal structure.
@@ -102,6 +103,7 @@ For each functional requirement, the following deliverables will be provided:
 ### Test Cases:
 
 1.	Login:
+
 •	General Case: Login with valid credentials.
 
 •	Error Case: Login with invalid password.
@@ -109,6 +111,7 @@ For each functional requirement, the following deliverables will be provided:
 •	Edge Case: Login with blank fields.
 
 2.	User Profile Management:
+
 •	General Case: Update user profile with valid data.
 
 •	Error Case: Update user profile with invalid email format.
