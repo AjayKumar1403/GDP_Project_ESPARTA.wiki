@@ -95,10 +95,10 @@ For each functional requirement, the following deliverables will be provided:
 •	Error Case: Update user profile with invalid email format.
 •	Edge Case: Update user profile with maximum character limit.
 3.	Data Entry:
-#### General Case: Enter valid data into all required fields.
-##### Error Case: Enter data with invalid format or characters.
-##### Edge Case: Enter data at the maximum allowed length.
+• General Case: Enter valid data into all required fields.
+• Error Case: Enter data with invalid format or characters.
+• Edge Case: Enter data at the maximum allowed length.
 
 ### Pass/Fail Criteria:
-##### Unit Tests: Pass if all automated tests pass without errors.
-##### Other Tests: Pass if all test cases execute successfully without any critical defects.
+• Unit Tests: Pass if all automated tests pass without errors.
+• Other Tests: Pass if all test cases execute successfully without any critical defects.
