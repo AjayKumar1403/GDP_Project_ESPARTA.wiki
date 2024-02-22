@@ -69,8 +69,10 @@ https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Functional-Requirement
 ### Features Not to be Tested:
 
 1.	Integration with External Systems:
+
 •	External systems integration will not be tested due to constraints on access and dependencies.
 2.	Performance Testing:
+
 •	Performance testing will not be conducted in this phase due to time limitations.
 3.	The system SHALL NOT store user passwords in plain text in the database.
 4.	The system SHALL NOT allow users to post explicit or offensive content.
