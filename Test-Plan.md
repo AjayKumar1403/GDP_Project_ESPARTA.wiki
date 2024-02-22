@@ -61,7 +61,7 @@ https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Functional-Requirement
 
 ### Tools:
 
-•	Test Management Tool: UI Testing 
+•	Test Management Tool: UI Testing
 •	Automation Testing Tool: Eclipse IDE, Selenium
 
 ### Methods:
