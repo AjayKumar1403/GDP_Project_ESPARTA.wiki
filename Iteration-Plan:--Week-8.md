@@ -21,12 +21,12 @@
 
 | Student  | Task     | Verification |
 |----------|----------|----------|
-| Ajay    | The system SHALL provide user profiles for artists and buyers. | The login form in the frontend will be  connected to the backend API for authentication. | 
-| Varsha    | Create a cart in the react | User details will be fetched from the backend and displayed |
-| Sahithi    | Connect the backend to MongoDB for storing user details. | The backend server will be connected to MongoDB and details will be stored in the database   |
-| Sailaja   | Define models for interacting with user data in Node.js.  |  Models for interacting with user data in Node.js will be defined| 
-| Vishnu  | Create test cases to verify user login with correct credentials. | Test cases have will be created to verify user login functionality.   |
-| Manoj    | Test user dashboard integration with backend data retrieval. |  Integration testing will be conducted to ensure the user dashboard integrates seamlessly with backend data retrieval  |
+| Ajay    | The system will provide user profiles  | The login form in the frontend will be  connected to the backend API for authentication. | 
+| Varsha    | Setting up the backend with Node.js and Express.js | Implement MongoDB connection using Mongoose for data modeling. |
+| Sahithi    | Designing the MongoDB schema for the cart | Implement MongoDB connection using Mongoose for data modeling.  |
+| Sailaja   | Implementing CRUD operations for the cart in the backend  |  Implement the corresponding CRUD operations in the MongoDB database using Mongoose.| 
+| Vishnu  | Setting up the frontend with React.js | Implement Redux or Context API for managing global state, including the state of the cart. |
+| Manoj    | Integrating the frontend with the backend |  Ensure seamless communication between the frontend and backend to maintain the state of the cart across the application.  |
 
 
 
@@ -35,5 +35,5 @@
 
           Demonstration through GitHub: Our  code is being pushed to the git hub with proper commits for the completed tasks. 
           The commit history, pull requests, and any discussions that took place during the development process.
-          The images are being displayed in the application UI.
+          
 
