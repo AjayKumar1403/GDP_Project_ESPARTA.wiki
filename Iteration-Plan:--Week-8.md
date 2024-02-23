@@ -23,7 +23,7 @@
 |----------|----------|----------|
 | Ajay    | The system will provide user profiles  | Created User Profiles can be verified in the frontend . | 
 | Varsha    | Setting up the backend with Node.js and Express.js | Implement MongoDB connection using Mongoose for data modeling. |
-| Sahithi    | Designing the MongoDB schema for the cart | Implement MongoDB connection using Mongoose for data modeling.  |
+| Sahithi    | Designing the MongoDB schema for the cart | Establish relationships between the cart and other relevant entities such as users and products.  |
 | Sailaja   | Implementing CRUD operations for the cart in the backend  |  Implement the corresponding CRUD operations in the MongoDB database using Mongoose.| 
 | Vishnu  | Setting up the frontend with React.js | Implement Redux or Context API for managing global state, including the state of the cart. |
 | Manoj    | Integrating the frontend with the backend |  Ensure seamless communication between the frontend and backend to maintain the state of the cart across the application.  |
