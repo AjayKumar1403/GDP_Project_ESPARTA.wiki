@@ -6,7 +6,7 @@
 
 * **Directions to set up a development environment:**
 
-  1. Go to the project repo: [Project Repo](https://github.com/AjayKumar1403/GDP_Project_ESPARTA) 
+  1. Go to the project repo: [Project Repo](https://github.com/AjayKumar1403/REACT-ESPARTO/tree/main) 
   2. Download the zip file and extract the contents.
   3. Open the extracted project folder using Visual Studio Code.
   4. Open the VS Code terminal using the shortcut: `` Ctrl+` ``
@@ -18,7 +18,7 @@
   10. The developer can write the code of his requirement in the specific project files
 
 * **Directions to run the code for testing:**
-  1. Go to the project repo: [Project Repo](https://github.com/AjayKumar1403/GDP_Project_ESPARTA) 
+  1. Go to the project repo: [Project Repo](https://github.com/AjayKumar1403/REACT-ESPARTO/tree/main) 
   2. Download the zip file and extract the contents.
   3. Open the extracted project folder using Visual Studio Code.
   4. Open the VS Code terminal using the shortcut: `` Ctrl+` ``
