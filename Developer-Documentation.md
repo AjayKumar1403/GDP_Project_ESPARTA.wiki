@@ -15,7 +15,7 @@
   7. Open another new VS Code terminal using the shortcut: `` Ctrl+Shift+` ``
   8. In the terminal, use the command: `cd react-app` and press `Enter` key.
   9. Run the command `npm i` and press `Enter` key and wait for the installation to complete.
-  10. The developer can write the code of his requirement in the 
+  10. The developer can write the code of his requirement in the specific project files
 
 * **Directions to run the code for testing:**
   1. Go to the project repo: [Project Repo](https://github.com/AjayKumar1403/GDP_Project_ESPARTA) 
