@@ -29,4 +29,4 @@
   9. In the terminal, use the command: `cd react-app` and press `Enter` key.
   10. Run the command `npm i` and press `Enter` key and wait for the installation to complete.
   11. Run the command `npm start`. The app opens up in a browser window.
-  12.The page provides options to login or signup. Upon successful login, it redirects to Home page and thereafter, one can continue using or testing the application.
+  12. The page provides options to login or signup. Upon successful login, it redirects to Home page and thereafter, one can continue using or testing the application.
