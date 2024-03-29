@@ -2,20 +2,20 @@
 
 
 
-| Student  | Task     | Status |
-|----------|----------|----------|
-| Ajay    | Integration with Payment Gateway  | Completed | 
-| Varsha    | Tokenization and Security |Completed |
-| Sahithi    | Server-side Handling | pending |
-| Sailaja   | Error Handling  |  pending | 
-| Vishnu  | Confirmation and Feedback | pending |
-| Manoj    | Testing |  pending  |
+| Student  | Task     | Status | Reason for incompletion |
+|----------|----------|----------| ----------|
+| Ajay    | Integration with Payment Gateway  | Completed | - |
+| Varsha    | Tokenization and Security |Completed | - |
+| Sahithi    | Server-side Handling | pending | Exploring on new libraries for improving the application performance |
+| Sailaja   | Error Handling  |  pending | Checking for best practices for handling different types of errors, determining error boundaries within the application, and establishing error logging and reporting strategies
+| Vishnu  | Confirmation and Feedback | pending | Updating the user interfaces for confirmation dialogs, feedback forms, or notifications, and ensuring that they align with the overall design and usability goals of the application.
+| Manoj    | Testing |  pending  | In-process of writing and executing tests which involves creating test suites for different components, writing unit tests to verify individual functionalities that are updated.
 
 
 
 •	**Which tasks from the previous iteration plan will you move to this current plan?**
         
-         All tasks from the previous iteration are completed
+         All pending tasks from the previous iteration are moving to this current plan.
 
 •     **An assignment of tasks to each group member**
 
