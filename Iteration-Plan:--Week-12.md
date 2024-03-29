@@ -21,8 +21,8 @@
 
 | Student  | Task     | Verification |
 |----------|----------|----------|
-| Ajay    | Integration with Payment Gateway  | Integrate the payment gateway SDK into your React.js application. | 
-| Varsha    | Tokenization and Security |Implement tokenization to securely transmit credit card data to the server without exposing sensitive information. |
+| Ajay    | Updating the User-Interface with new font  | Updated font will be  available in the application | 
+| Varsha    | Change Footer links User-Interface | Updated footer links font will be  available in the application  |
 | Sahithi    | Server-side Handling | Integrate with the payment gateway API to process the payment using the tokenized credit card information.  |
 | Sailaja   | Error Handling  |  Handle errors gracefully, displaying meaningful error messages to the user in case of validation failures, network errors, or payment processing errors. | 
 | Vishnu  | Confirmation and Feedback | Provide feedback to the user upon successful payment, displaying a confirmation message |
