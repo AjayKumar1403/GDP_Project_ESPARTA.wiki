@@ -12,7 +12,7 @@
 - [Link to Completed test cases Documentation](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/TestPlan) 
 
 2) **Completed (Has tests but needs more tests or fixes)**
-- The system SHALL facilitate secure online payments for purchased artwork.
+- The system SHALL facilitate secure online payments for purchased artwork. [Test Case ID - 13](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/TestPlan)
 
 3) **Completed (Untestable)**
 - The system SHALL store user data securely and handle user privacy in compliance with applicable data protection laws.
