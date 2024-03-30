@@ -1,1 +1,76 @@
 ## Test Plan
+
+**Introduction:** This test plan outlines the testing approach for ESPARTA, an online platform connecting artists and buyers. It aims to ensure the system functions as expected, meeting functional requirements while maintaining quality and security standards.
+
+**Purpose of the Document:** This document serves as a guide for testing ESPARTA's features, identifying tools, methods, and deliverables necessary for comprehensive testing.
+
+**Summary of Goals:** Verify the functionality, security, and quality of ESPARTA platform, ensuring it meets user requirements and complies with data protection laws.
+
+**Constraints:** Limited resources may affect the depth and extent of testing, prioritizing critical features for thorough examination.
+References: Functional Requirements Document (FReD) for ESPARTA.
+
+**Functional Requirements:**
+  * **Features to be Tested:**
+    1. Account Registration for Artists and Buyers
+    2. User Profiles
+    3. Artwork Upload
+    4. Artwork Search
+    5. Secure Online Payments
+    6. Messaging System
+    7. Favorite Artwork 
+    8. Gallery Management for Artists
+  * **Features not to be Tested:**
+    1. Offline Mode (Excluded due to resource constraints.)
+    2. Feedback and Ratings
+    3. Data Security and Privacy
+    4. Automated Image Compression
+
+**Methods:** 
+  * Black box testing for functionality
+  * Regression testing for maintenance
+  * Penetration testing for security
+
+**Test Deliverables:**
+  * Test cases for each function requirement
+  * Test reports detailing test results and issues occured.
+
+**Testing of Functional Requirements:**
+  1. **Account Registration:**
+     * Testing method: Black box testing
+     * Test cases: Verify successful registration, handle invalid inputs.
+     * Pass/fail criteria: Successful registration without errors.
+
+  2. **User Profiles:**
+     * Testing method: Black box testing
+     * Test cases: Ensure profile creation and update.
+     * Pass/fail criteria: Profiles created without errors, data accurately updated.
+
+  3. **Artwork Upload**:
+     * Testing method: Black box testing
+     * Test cases: Validate image upload functionality.
+     * Pass/fail criteria: Images uploaded successfully, supported formats verified.
+
+  4. **Artwork Search**:
+     * Testing method: Black box testing
+     * Test cases: Verify search by artwork name, category and price.
+     * Pass/fail criteria: Accurate search results displayed.
+
+  5. **Secure Online Payments**:
+     * Testing method: Black box testing
+     * Test cases: Simulate payment transactions.
+     * Pass/fail criteria: Payments processed securely without errors.
+
+  6. **Messaging System**:
+     * Testing method: Black box testing
+     * Test cases: Test message sending and receiving.
+     * Pass/fail criteria: Messages delivered accurately.
+
+  7. **Feedback and Ratings**:
+     * Testing method: Black box testing
+     * Test cases: Verify feedback submission, rating system functionality.
+     * Pass/fail criteria: Feedback recorded correctly, ratings reflect user input.
+
+  8. **Data Security and Privacy**:
+     * Testing method: Penetration testing
+     * Test cases: Access encryption, access controls.
+     * Pass/fail criteria: No breaches detected, compliance with data protection laws ensured.
