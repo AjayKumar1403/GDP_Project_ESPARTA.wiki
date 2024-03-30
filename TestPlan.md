@@ -99,3 +99,12 @@ References: Functional Requirements Document (FReD) for ESPARTA.
       * Testing method: Black box testing.
       * Test cases: Verify language options, translation accuracy.
       * Pass/fail criteria: Languages switch seamlessly, content displayed accurately.
+
+***
+|||||
+|-----------------|-------------------------------------------------------------------|---------------------|-----------|
+|Test Case ID     |Test Case Description                                              |Created by           |Reviewed by|
+|1                |Test the register functionality                                    |Sahithi              |Ajay       |
+|Test scenario    |Verify if a new user can be able to create a new account.         |||
+
+
