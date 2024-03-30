@@ -74,3 +74,13 @@ References: Functional Requirements Document (FReD) for ESPARTA.
      * Testing method: Penetration testing
      * Test cases: Access encryption, access controls.
      * Pass/fail criteria: No breaches detected, compliance with data protection laws ensured.
+
+  9. **Automated Image Compression**:
+     * Testing method: Black box testing
+     * Test cases: Upload large images, check compression.
+     * Pass/fail criteria: Images compressed successfully, maintaining quality.
+
+  10. **Favorite artwork**:
+     * Testing method: Black box testing
+     * Test cases: Test adding or removing artwork as favorites.
+     * Pass/fail criteria: Actions performed accurately, reflected in user profiles.
