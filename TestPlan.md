@@ -103,20 +103,20 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 ***
 
 |||
-|---|---|
-|**Test Case ID**|1|
-|**Test Case Description**|Test the "Register" functionality|
-|**Test Scenario**|Verify if a new user can be able to create a new account.|
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |1                                                        |
+|**Test Case Description**  |Test the "Register" functionality|
+|**Test Scenario**          |Verify if a new user can be able to create a new account.|
 |**Pre-requisites**||
 |**Test data**||
 
 
-|Step #|Step details|Expected results|Actual results|Pass/Fail/Not executed/Suspended|
-|:-:|---|---|:-:|:-:|
-|1|Navigate to localhost:3000|Site should open|As expected|Pass|
-|2|Click on the login button in the header|The site should navigate to the login/sign-up page|As expected|Pass|
-|3|Click on the signup button|Registration form should open|As expected|Pass|
-|4|Enter Username, Mobile, Email & Password|Credentials can be entered|As expected|Pass|
-|5|Click on Sign-up|Alert: saved success|As expected|Pass|
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Navigate to localhost:3000                |Site should open                                     |As expected    |Pass|
+|2     |Click on the login button in the header   |The site should navigate to the login/sign-up page   |As expected    |Pass|
+|3     |Click on the signup button                |Registration form should open                        |As expected    |Pass|
+|4     |Enter Username, Mobile, Email & Password  |Credentials can be entered                           |As expected    |Pass|
+|5     |Click on Sign-up                          |Alert: saved success                                 |As expected    |Pass|
 
 
