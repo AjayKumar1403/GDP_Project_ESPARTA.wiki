@@ -9,6 +9,7 @@
 - The system SHALL provide a messaging system for communication between artists and buyers regarding artwork inquiries and transactions.
 - The system SHOULD provide users with the option to save favorite artwork and follow artists.
 - The system SHOULD allow artists to create and manage their galleries or collections.
+- [Link to Completed test cases Documentation](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/TestPlan) 
 
 2) **Completed (Has tests but needs more tests or fixes)**
 - The system SHALL facilitate secure online payments for purchased artwork.
