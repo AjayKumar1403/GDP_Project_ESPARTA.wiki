@@ -119,4 +119,23 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |4     |Enter Username, Mobile, Email & Password  |Credentials can be entered                           |As expected    |Pass|
 |5     |Click on Sign-up                          |Alert: saved success                                 |As expected    |Pass|
 
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |2                                                        |
+|**Test Case Description**  |Test the “register” functionality with existing username and email address|
+|**Test Scenario**          |Verify if an existing user can register for a new account with existing credentials.|
+|**Pre-requisites**         |User should be already registered                        |
+|**Test data**              |{Username, Password} = {Vishnu01, s560446}|
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Navigate to localhost:3000                |Site should open                                     |As expected    |Pass|
+|2     |Click on the login button in the header   |The site should navigate to the login/sign-up page   |As expected    |Pass|
+|3     |Click on the signup button                |Registration form should open                        |As expected    |Pass|
+|4     |Enter Mobile number, {Username, Email, Password}={Vishnu01, s560446@nwmissouri.edu, s560446}  |Credentials can be entered                           |As expected    |Pass|
+|5     |Click on Sign-up                          |It should throw an error and the user should not be created. |As expected    |Pass|
+
 
