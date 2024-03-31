@@ -262,4 +262,38 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
 |1     |Login using an account                |User should be logged in                                     |As expected    |Pass|
 |2     |Click on the search bar in the header and then type the keywords to search  |Entered text should be displayed   |As expected    |Pass|
-|3     |Click on search icon.                |It should display the list of artworks as the search results |As expected    |Pass|
+|3     |Click on search icon.                |It should display the list of appropriate artworks as the search results |As expected    |Pass|
+
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |10                                                        |
+|**Test Case Description**  |Test the favorites feature.|
+|**Test Scenario**          |Verify if the user (artist) can like or add an artwork to favorites.|
+|**Pre-requisites**         |User should be already registered.                        |
+|**Test data**              |{Username, Password} = {ajay, 123}|
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Login using an account                |User should be logged in                                     |As expected    |Pass|
+|2     |Click on the heart icon of any artwork  |The heart icon should turn red color   |As expected    |Pass|
+|3     |Click on the user icon in the header and then click on "FAVORITES".                |It should display the list of artworks liked by the user. |As expected    |Pass|
+
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |11                                                        |
+|**Test Case Description**  |Test the favorites feature.|
+|**Test Scenario**          |Verify if the user (artist) can remove an artwork from favorites.|
+|**Pre-requisites**         |User should be already registered. User should have at least one artwork in the favorites.                       |
+|**Test data**              |{Username, Password} = {ajay, 123}|
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Login using an account                |User should be logged in                                     |As expected    |Pass|
+|2     |Click on the red color heart icon of any artwork  |The heart icon should turn gray color   |As expected    |Pass|
+|3     |Click on the user icon in the header and then click on "FAVORITES".                |It should not display the list of artworks just removed from favorites by the user. |As expected    |Pass|
