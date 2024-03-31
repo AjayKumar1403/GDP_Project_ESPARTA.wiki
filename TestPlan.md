@@ -153,6 +153,61 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
 |1     |Navigate to localhost:3000                |Site should open                                     |As expected    |Pass|
 |2     |Click on the login button in the header   |The site should navigate to the login/sign-up page   |As expected    |Pass|
-|3     |Click on the signup button                |Registration form should open                        |As expected    |Pass|
-|4     |Enter Mobile number, {Username, Email, Password}={Vishnu01, s560446@nwmissouri.edu, s560446}  |Credentials can be entered                           |As expected    |Pass|
-|5     |Click on Sign-up                          |It should throw an error and the user should not be created. |As expected    |Pass|
+|3     |Enter Username & Password                |Credentials can be entered                           |As expected    |Pass|
+|4     |Click on Submit                          |User should be logged in successfully. |As expected    |Pass|
+
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |4                                                        |
+|**Test Case Description**  |Test the “user profile” section.|
+|**Test Scenario**          |Verify if the profile information can be edited.|
+|**Pre-requisites**         |User should be already registered                        |
+|**Test data**              |{Username, Password} = {ajay, 123}|
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Login using an account                |User should be logged in                                     |As expected    |Pass|
+|2     |Navigate to the profile page. (**In the header**, click on the user icon and then click on "MY PROFILE". _**(OR)**_ **In the footer**, click on "MY ACCOUNT"  |The site should navigate to the profile page   |As expected    |Pass|
+|3     |Click on the "Edit Profile" link                |It should show the profile information form                           |As expected    |Pass|
+|4     |Change mobile number, password, about, profile image, or username(new) or email(new)                          |The corresponding field should be editable. |As expected    |Pass|
+|5     |Click on submit button                          |Alert: saved success. |As expected    |Pass|
+
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |5                                                        |
+|**Test Case Description**  |Test the “user profile” section (with duplicate credentials).|
+|**Test Scenario**          |Verify if the profile information can be saved upon entering existing user credentials.|
+|**Pre-requisites**         |User should be already registered                        |
+|**Test data**              |{Username, Password} = {ajay, 123}|
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Login using an account                |User should be logged in                                     |As expected    |Pass|
+|2     |Navigate to the profile page. (**In the header**, click on the user icon and then click on "MY PROFILE". _**(OR)**_ **In the footer**, click on "MY ACCOUNT"  |The site should navigate to the profile page   |As expected    |Pass|
+|3     |Click on the "Edit Profile" link                |It should show the profile information form                           |As expected    |Pass|
+|4     |Click on username or email                          |The corresponding field should be editable. |As expected    |Pass|
+|5     |Type an existing username(`Vishnu01`) or email(`s560446@nwmissouri.edu`) and click on submit button                          |It should throw an error and the details should not be updated. |As expected    |Pass|
+
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |6                                                        |
+|**Test Case Description**  |Test the artwork upload functionality.|
+|**Test Scenario**          |Verify if the user can upload an artwork.|
+|**Pre-requisites**         |User should be already registered                        |
+|**Test data**              |{Username, Password} = {ajay, 123}|
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Login using an account                |User should be logged in                                     |As expected    |Pass|
+|2     |Click on the user icon in the header and then click on "ADD PRODUCT"  |The site should navigate to the upload page   |As expected    |Pass|
+|3     |Fill in the details "Art Name", "Art Description", "Art Price", "Art Category" and choose the art images.                |Credentials can be entered.                           |As expected    |Pass|
+|4     |Click on submit button                          |Alert: saved success |As expected    |Pass|
