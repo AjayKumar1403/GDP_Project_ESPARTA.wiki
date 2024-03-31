@@ -211,3 +211,21 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |2     |Click on the user icon in the header and then click on "ADD PRODUCT"  |The site should navigate to the upload page   |As expected    |Pass|
 |3     |Fill in the details "Art Name", "Art Description", "Art Price", "Art Category" and choose the art images.                |Credentials can be entered.                           |As expected    |Pass|
 |4     |Click on submit button                          |Alert: saved success |As expected    |Pass|
+
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |7                                                        |
+|**Test Case Description**  |Test if the artist can manage the artwork uploaded.|
+|**Test Scenario**          |Verify if the user (artist) can edit the details of his artwork.|
+|**Pre-requisites**         |User should be already registered. User should have uploaded an artwork.                        |
+|**Test data**              |{Username, Password} = {ajay, 123}|
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Login using an account                |User should be logged in                                     |As expected    |Pass|
+|2     |Click on the user icon in the header and then click on "MY ARTS"  |The site should navigate to the arts page   |As expected    |Pass|
+|3     |Click on "Edit Product" link.                |The site should navigate to the edit product page.                           |As expected    |Pass|
+|4     |Edit any details “Product Name”, “Product Description”, “Product Price”, “Product Category”, “Product Image” and then click on submit button                          |Alert: saved success |As expected    |Pass|
