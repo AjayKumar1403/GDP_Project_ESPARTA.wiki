@@ -246,3 +246,20 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |1     |Login using an account                |User should be logged in                                     |As expected    |Pass|
 |2     |Click on the user icon in the header and then click on "MY ARTS"  |The site should navigate to the arts page   |As expected    |Pass|
 |3     |Click on "Delete Product" link.                |Alert: delete success |As expected    |Pass|
+
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |9                                                        |
+|**Test Case Description**  |Test the search functionality.|
+|**Test Scenario**          |Verify if the user (artist) can search for an artwork.|
+|**Pre-requisites**         |User should be already registered.                        |
+|**Test data**              |{Username, Password} = {ajay, 123}|
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Login using an account                |User should be logged in                                     |As expected    |Pass|
+|2     |Click on the search bar in the header and then type the keywords to search  |Entered text should be displayed   |As expected    |Pass|
+|3     |Click on search icon.                |It should display the list of artworks as the search results |As expected    |Pass|
