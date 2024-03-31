@@ -316,3 +316,22 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |3     |In the chat text field, type a message and click on send button.                |It should show the message sent by the user in the form of chat thread                           |As expected    |Pass|
 |4     |Logout and then login using the account (ajay)                          |User should be logged in as ajay. |As expected    |Pass|
 |5     |Open the same artwork                         |It should show the message sent by the user Vishnu01 in the chat thread. |As expected    |Pass|
+
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |13                                                        |
+|**Test Case Description**  |Test the payments functionality.|
+|**Test Scenario**          |Verify if the user can purchase an artwork.|
+|**Pre-requisites**         |User should be already registered                        |
+|**Test data**              |{Username, Password} = {ajay, 123}|
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Login using the account (Vishnu01)               |User should be logged in as Vishnu01                                     |As expected    |Pass|
+|2     |Click on any artwork  |The site should navigate to the artwork details page.   |As expected    |Pass|
+|3     |Click on "Checkout Now" button.                |It should show the Payment dialog box.                           |As expected    |Pass|
+|4     |Enter the email, name and address and then click on "Payment info" button.                          |It should navigate to the credit/debit card details section. |As expected    |Pass|
+|5     |Enter the card details and then click on "Pay" button.                         |It should show a message saying payment is successful. |As expected    |Pass|
