@@ -297,3 +297,22 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |1     |Login using an account                |User should be logged in                                     |As expected    |Pass|
 |2     |Click on the red color heart icon of any artwork  |The heart icon should turn gray color   |As expected    |Pass|
 |3     |Click on the user icon in the header and then click on "FAVORITES".                |It should not display the list of artworks just removed from favorites by the user. |As expected    |Pass|
+
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |12                                                        |
+|**Test Case Description**  |Test the messaging functionality.|
+|**Test Scenario**          |Verify if the user can send a message to the artist of an artwork.|
+|**Pre-requisites**         |User should be already registered                        |
+|**Test data**              |{Username, Password} = {Vishnu01, s560446}, {ajay, 123}|
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Login using the account (Vishnu01)               |User should be logged in as Vishnu01                                     |As expected    |Pass|
+|2     |Click on any artwork  |The site should navigate to the artwork details page, where it has chat option.   |As expected    |Pass|
+|3     |In the chat text field, type a message and click on send button.                |It should show the message sent by the user in the form of chat thread                           |As expected    |Pass|
+|4     |Logout and then login using the account (ajay)                          |User should be logged in as ajay. |As expected    |Pass|
+|5     |Open the same artwork                         |It should show the message sent by the user Vishnu01 in the chat thread. |As expected    |Pass|
