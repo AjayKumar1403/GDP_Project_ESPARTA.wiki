@@ -205,6 +205,16 @@
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/ba07b0d7-1741-4949-a2b0-0c1de1ff986d)
 
+***
+* **Sales:**
+  * Click on the user icon in the header and then click on "My Orders"
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/d1105676-2fad-4a1f-a41c-72f11fb81424)
+
+  * It displays the information about the products sold and the revenue generated.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/0f1b27dc-3690-41b0-a9fd-df0800faae0c)
+
 
 
 
