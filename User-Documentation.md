@@ -58,4 +58,13 @@
   * The user is successfully logged in.
 
 *** 
-* 
+* **User Profile:**
+  * Navigate to the profile page using any one of the following:
+    * Header: Click on the user icon and then click on "MY PROFILE"
+      
+      ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/61897ea9-baef-4b99-8936-6660ca256a87)
+
+    * Footer: Click on "MY ACCOUNT".
+
+      ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/58d1c5b1-02ea-4ba3-b548-5fb3d4f02972)
+
