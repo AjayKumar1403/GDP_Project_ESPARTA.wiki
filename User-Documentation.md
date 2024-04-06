@@ -193,7 +193,9 @@
 
   * It displays the message "Delete success"
 
-    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/ce74aee2-d38f-41af-b767-b83ed278b839)
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/ce74aee2-d38f-41af-b767-b83ed278b839) <br/>
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/bbafd7aa-1c36-4819-9387-7be4d07c3249)
+
 
 ***
 * **Orders (if purchased any artwork):**
