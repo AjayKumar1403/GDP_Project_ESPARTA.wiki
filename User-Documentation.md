@@ -84,6 +84,14 @@
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/d9569e5e-fb07-4d21-a35a-ac3ea4eafc9a)
 
 *** 
+* **Favorites feature:**
+  * To add an artwork to favorites, click on the heart icon of any artwork.
+    
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/b6c0f81b-890b-41a2-982a-7477de192ffc)
 
+  * If the heart icon turns red, it is added to the favorites.
 
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/602bbf36-ad43-4300-8251-716cd6078532)
+
+* 
 
