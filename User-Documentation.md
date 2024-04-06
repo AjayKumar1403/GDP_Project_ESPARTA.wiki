@@ -68,3 +68,11 @@
 
       ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/58d1c5b1-02ea-4ba3-b548-5fb3d4f02972)
 
+  * It displays the profile information.
+  * The user can edit the profile information by clicking on "Edit Profile" link.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/a3450c45-4490-4fae-817e-46f3390df7ef)
+    
+  * If updated any details, click on "SUBMIT" button.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/9066bbf3-1486-42dd-804d-86f6b3d851d6)
