@@ -149,18 +149,6 @@
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/d3159de1-9475-4682-8330-483a2456c65e)
 
-
-
-
-
-    
-
-
-
-
-
-
-
 *** 
 * **Favorites feature:**
   * To add an artwork to favorites, click on the heart icon (gray color) of any artwork.
@@ -180,6 +168,35 @@
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/8a9a6d9f-8fd2-4ca9-8a1d-ad8708c9814d)
 
   * To remove an artwork from favorites, click on the red heart symbol of the artwork. The heart symbols turns gray color and the item is removed from the favorites.
+
+***
+* **Manage the added artwork (should have uploaded an artwork):**
+  * To check the artwork uploaded, click on the user icon in the header and then click on "MY ARTS".
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/eb34a1c7-b346-4f7c-bedf-d9ef98775e55)
+
+  * Then it navigates to the my-arts page, where all the artworks uploaded by the user are displayed.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/afacba54-8e77-4ab9-9d1a-34e7cebc2099)
+
+  * Click on "Edit Product"
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/9ba7d76e-5d9d-4f4c-b7d9-07d5d6ce52b0)
+
+  * It navigates to the edit-product page. Edit any details “Product Name”, “Product Description”, “Product Price”, “Product Category”, “Product Image” and then click on submit button. It displays a message "saved success.". And the product is updated.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/ecc152a6-42e9-421c-b367-41e2d4e63df9)
+
+  * To delete the product, click on "Delete Product"
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/2867ee91-d6c9-423f-9038-e0ef2988205c)
+
+  * It displays the message "Delete success"
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/ce74aee2-d38f-41af-b767-b83ed278b839)
+
+
+
 
 
 
