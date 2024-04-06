@@ -17,6 +17,9 @@
 ## **Buyer guide:**
 * **Home page:**
   * When the application is launched, the home page is visible. In the top of the header, it contains the logo, search bar, search icon and user menu. In the second line of the header, we have the tabs that depict the categories we have. They are "HOME", "PAINTINGS", "POTRAITS", "COLLAGES", "OIL PAINTS", and "ABSTRACT PAINTS".
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/b17ab81a-8fdc-46cb-a2cc-f05ef29fb340)
+
   * The body of the home page contains the artwork.
   * The footer of the home page contains about ESPARTA, links to "MY PROFILE" and contact details.
 
