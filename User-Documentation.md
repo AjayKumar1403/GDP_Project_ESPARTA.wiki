@@ -170,7 +170,7 @@
   * To remove an artwork from favorites, click on the red heart symbol of the artwork. The heart symbols turns gray color and the item is removed from the favorites.
 
 ***
-* **Manage the added artwork (should have uploaded an artwork):**
+* **Manage the added artwork (if already uploaded an artwork):**
   * To check the artwork uploaded, click on the user icon in the header and then click on "MY ARTS".
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/eb34a1c7-b346-4f7c-bedf-d9ef98775e55)
@@ -196,7 +196,7 @@
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/ce74aee2-d38f-41af-b767-b83ed278b839)
 
 ***
-* **Orders:**
+* **Orders (If purchased any artwork):**
   * Click on the user icon in the header and then click on "My Orders"
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/96b44f50-bd9c-4da1-8633-31ffdee2d440)
@@ -206,7 +206,7 @@
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/ba07b0d7-1741-4949-a2b0-0c1de1ff986d)
 
 ***
-* **Sales:**
+* **Sales (If sold any artwork):**
   * Click on the user icon in the header and then click on "My Orders"
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/d1105676-2fad-4a1f-a41c-72f11fb81424)
