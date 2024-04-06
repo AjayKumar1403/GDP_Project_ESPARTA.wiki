@@ -70,35 +70,15 @@ References: Functional Requirements Document (FReD) for ESPARTA.
      * Test cases: Verify feedback submission, rating system functionality.
      * Pass/fail criteria: Feedback recorded correctly, ratings reflect user input.
 
-  8. **Data Security and Privacy**:
-     * Testing method: Penetration testing
-     * Test cases: Access encryption, access controls.
-     * Pass/fail criteria: No breaches detected, compliance with data protection laws ensured.
-
-  9. **Automated Image Compression**:
-     * Testing method: Black box testing
-     * Test cases: Upload large images, check compression.
-     * Pass/fail criteria: Images compressed successfully, maintaining quality.
-
-  10. **Favorite artwork**:
+  8. **Favorite artwork**:
       * Testing method: Black box testing.
       * Test cases: Test adding or removing artwork as favorites.
       * Pass/fail criteria: Actions performed accurately, reflected in user profiles.
 
-  11. **Gallery management for Artists**:
+  9. **Gallery management for Artists**:
       * Testing method: Black box testing
       * Test cases: Test gallery creation, artwork organization.
       * Pass/fail criteria: Galleries created successfully, artworks displayed correctly.
-
-  12. **Content Moderation Tool**:
-      * Testing method: Black box testing.
-      * Test cases: Test reporting content, moderation actions.
-      * Pass/fail criteria: Reported content reviewed and moderated appropriately.
-
-  13. **Multilingual Support**:
-      * Testing method: Black box testing.
-      * Test cases: Verify language options, translation accuracy.
-      * Pass/fail criteria: Languages switch seamlessly, content displayed accurately.
 
 ***
 
