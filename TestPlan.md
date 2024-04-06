@@ -19,16 +19,15 @@ References: Functional Requirements Document (FReD) for ESPARTA.
     6. Messaging System
     7. Favorite Artwork 
     8. Gallery Management for Artists
+    9. Feedback and Ratings
   * **Features not to be Tested:**
     1. Offline Mode (Excluded due to resource constraints.)
-    2. Feedback and Ratings
-    3. Data Security and Privacy
-    4. Automated Image Compression
+    2. Data Security and Privacy
+    3. Automated Image Compression
 
 **Methods:** 
   * Black box testing for functionality
   * Regression testing for maintenance
-  * Penetration testing for security
 
 **Test Deliverables:**
   * Test cases for each function requirement
