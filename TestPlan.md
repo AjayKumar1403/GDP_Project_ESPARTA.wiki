@@ -209,6 +209,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |**Test Scenario**          |Verify if the profile information can be edited.|
 |**Pre-requisites**         |User should be already registered                        |
 |**Test data**              |{Username, Password} = {ajay, 123}|
+|**Test Case Type**         | General working case                                                  |
 
 
 |Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
@@ -228,6 +229,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |**Test Scenario**          |Verify if the profile information can be saved upon entering existing user credentials.|
 |**Pre-requisites**         |User should be already registered                        |
 |**Test data**              |{Username, Password} = {ajay, 123}|
+|**Test Case Type**         | Error case                                                  |
 
 
 |Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
@@ -247,6 +249,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |**Test Scenario**          |Verify if the user can upload an artwork.|
 |**Pre-requisites**         |User should be already registered                        |
 |**Test data**              |{Username, Password} = {ajay, 123}|
+|**Test Case Type**         | General working case                                                  |
 
 
 |Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
@@ -265,6 +268,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |**Test Scenario**          |Verify if the user (artist) can edit the details of his artwork.|
 |**Pre-requisites**         |User should be already registered. User should have uploaded an artwork.                        |
 |**Test data**              |{Username, Password} = {ajay, 123}|
+|**Test Case Type**         | General working case                                                  |
 
 
 |Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
@@ -283,6 +287,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |**Test Scenario**          |Verify if the user (artist) can delete his artwork.|
 |**Pre-requisites**         |User should be already registered. User should have uploaded an artwork.                        |
 |**Test data**              |{Username, Password} = {ajay, 123}|
+|**Test Case Type**         | General working case                                                  |
 
 
 |Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
@@ -300,6 +305,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |**Test Scenario**          |Verify if the user (artist) can search for an artwork.|
 |**Pre-requisites**         |User should be already registered.                        |
 |**Test data**              |{Username, Password} = {ajay, 123}|
+|**Test Case Type**         | General working case                                                  |
 
 
 |Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
@@ -312,11 +318,30 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |9                                                        |
+|**Test Case Description**  |Test the search functionality.|
+|**Test Scenario**          |Verify if the user (artist) can search for an artwork that is not available|
+|**Pre-requisites**         |User should be already registered.                        |
+|**Test data**              |{Username, Password} = {ajay, 123}|
+|**Test Case Type**         | General working case                                                  |
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Login using an account                |User should be logged in                                     |As expected    |Pass|
+|2     |Click on the search bar in the header and then type the keywords to search  |Entered text should be displayed   |As expected    |Pass|
+|3     |Click on search icon.                |It should display the message "No Results Found" |As expected    |Pass|
+
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
 |**Test Case ID**           |10                                                        |
 |**Test Case Description**  |Test the favorites feature.|
 |**Test Scenario**          |Verify if the user (artist) can like or add an artwork to favorites.|
 |**Pre-requisites**         |User should be already registered.                        |
 |**Test data**              |{Username, Password} = {ajay, 123}|
+|**Test Case Type**         | General working case                                                  |
 
 
 |Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
@@ -334,6 +359,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |**Test Scenario**          |Verify if the user (artist) can remove an artwork from favorites.|
 |**Pre-requisites**         |User should be already registered. User should have at least one artwork in the favorites.                       |
 |**Test data**              |{Username, Password} = {ajay, 123}|
+|**Test Case Type**         | General working case                                                  |
 
 
 |Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
@@ -351,6 +377,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |**Test Scenario**          |Verify if the user can send a message to the artist of an artwork.|
 |**Pre-requisites**         |User should be already registered                        |
 |**Test data**              |{Username, Password} = {Vishnu01, s560446}, {ajay, 123}|
+|**Test Case Type**         | General working case                                                  |
 
 
 |Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
@@ -370,6 +397,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |**Test Scenario**          |Verify if the user can purchase an artwork.|
 |**Pre-requisites**         |User should be already registered                        |
 |**Test data**              |{Username, Password} = {ajay, 123}|
+|**Test Case Type**         | General working case                                                  |
 
 
 |Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
@@ -379,3 +407,4 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |3     |Click on "Checkout Now" button.                |It should show the Payment dialog box.                           |As expected    |Pass|
 |4     |Enter the email, name and address and then click on "Payment info" button.                          |It should navigate to the credit/debit card details section. |As expected    |Pass|
 |5     |Enter the card details and then click on "Pay" button.                         |It should show a message saying payment is successful. |As expected    |Pass|
+
