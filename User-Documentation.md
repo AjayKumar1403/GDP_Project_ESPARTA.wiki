@@ -119,6 +119,42 @@
     
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/a72a27cc-368b-4851-b136-736556fe6516)
 
+***
+* **Messaging functionality:**
+  * Click on the desired artwork.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/80ed90c9-3331-47ad-aec8-52e27f283042)
+
+  * It navigates to the product details page. In the product details page, type in the chat text field and click on send button. 
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/e3e34995-ee04-40ac-8f04-9c265cd8c5b6)
+
+  * The artist receives the message.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/cd9e391b-9ae1-49af-89a3-c1c8f035d687)
+
+  * The artist can send a reply. The conversation is displayed in the form of a threaded discussion.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/430c4add-090f-462b-9ae6-1cefe1ffa32f)
+
+***
+* **Rating feature:**
+  * Click on a desired artwork.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/20cbe131-d5b4-424f-b63f-4b5adb52de99)
+
+  * It navigates to the product details page. In the product details page, provide the rating on a scale of 1 to 5 and then click on "Submit Rating" button. It posts the rating and also updates the average rating.
+    
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/46f77ee8-ebf9-4384-9263-2aeaaf2ab1f3) </br>
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/d3159de1-9475-4682-8330-483a2456c65e)
+
+
+
+
+
+    
+
 
 
 
@@ -145,7 +181,5 @@
 
   * To remove an artwork from favorites, click on the red heart symbol of the artwork. The heart symbols turns gray color and the item is removed from the favorites.
 
-***
-* 
 
 
