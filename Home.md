@@ -33,3 +33,6 @@ A webstore for art collections which can be posted by artists and bought by gues
 
 ### Developer Documentation
 [Developer documentation](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/Developer-Documentation)
+
+### User Documentation
+[User documentation](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/wiki/User-Documentation)
