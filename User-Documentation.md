@@ -20,6 +20,9 @@
   * The body of the home page contains the artwork.
   * The footer of the home page contains about ESPARTA, links to "MY PROFILE" and contact details.
 
-* Register
+* **Register:**
 ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/42fb0c9f-9923-422e-8298-80dc0814d634)
 
+* **Login:**
+  * Click on the login button. It should open the login page.
+![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/e101b5b9-5c6c-4487-9441-58b2a99f60cd)
