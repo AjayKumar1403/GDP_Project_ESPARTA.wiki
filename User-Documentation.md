@@ -195,6 +195,15 @@
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/ce74aee2-d38f-41af-b767-b83ed278b839)
 
+***
+* **Orders:**
+  * Click on the user icon in the header and then click on "My Orders"
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/96b44f50-bd9c-4da1-8633-31ffdee2d440)
+
+  * It displays all the purchases made by the user. Each purchase has unique Order Id, price, purchase date and time.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/ba07b0d7-1741-4949-a2b0-0c1de1ff986d)
 
 
 
