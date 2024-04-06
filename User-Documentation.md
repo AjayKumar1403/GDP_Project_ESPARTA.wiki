@@ -196,7 +196,7 @@
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/ce74aee2-d38f-41af-b767-b83ed278b839)
 
 ***
-* **Orders (If purchased any artwork):**
+* **Orders (if purchased any artwork):**
   * Click on the user icon in the header and then click on "My Orders"
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/96b44f50-bd9c-4da1-8633-31ffdee2d440)
@@ -206,7 +206,7 @@
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/ba07b0d7-1741-4949-a2b0-0c1de1ff986d)
 
 ***
-* **Sales (If sold any artwork):**
+* **Sales (if sold any artwork):**
   * Click on the user icon in the header and then click on "My Orders"
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/d1105676-2fad-4a1f-a41c-72f11fb81424)
@@ -215,7 +215,4 @@
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/0f1b27dc-3690-41b0-a9fd-df0800faae0c)
 
-
-
-
-
+***
