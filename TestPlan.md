@@ -165,7 +165,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
-|**Test Case ID**           |3                                                        |
+|**Test Case ID**           |4                                                        |
 |**Test Case Description**  |Test the “login” functionality.|
 |**Test Scenario**          |Verify that, upon entering valid Username and wrong password, the user gets an error message.|
 |**Pre-requisites**         |User should be already registered                        |
@@ -184,7 +184,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
-|**Test Case ID**           |3                                                        |
+|**Test Case ID**           |5                                                        |
 |**Test Case Description**  |Test the “login” functionality.|
 |**Test Scenario**          |Verify that, upon entering Wrong Username and valid password, the user gets an error message.|
 |**Pre-requisites**         |User should be already registered                        |
@@ -204,7 +204,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
-|**Test Case ID**           |4                                                        |
+|**Test Case ID**           |6                                                        |
 |**Test Case Description**  |Test the “user profile” section.|
 |**Test Scenario**          |Verify if the profile information can be edited.|
 |**Pre-requisites**         |User should be already registered                        |
@@ -224,7 +224,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
-|**Test Case ID**           |5                                                        |
+|**Test Case ID**           |7                                                        |
 |**Test Case Description**  |Test the “user profile” section (with duplicate credentials).|
 |**Test Scenario**          |Verify if the profile information can be saved upon entering existing user credentials.|
 |**Pre-requisites**         |User should be already registered                        |
@@ -244,7 +244,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
-|**Test Case ID**           |6                                                        |
+|**Test Case ID**           |8                                                       |
 |**Test Case Description**  |Test the artwork upload functionality.|
 |**Test Scenario**          |Verify if the user can upload an artwork.|
 |**Pre-requisites**         |User should be already registered                        |
@@ -263,7 +263,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
-|**Test Case ID**           |7                                                        |
+|**Test Case ID**           |9                                                        |
 |**Test Case Description**  |Test if the artist can manage/delete the artwork uploaded.|
 |**Test Scenario**          |Verify if the user (artist) can edit the details of his artwork.|
 |**Pre-requisites**         |User should be already registered. User should have uploaded an artwork.                        |
@@ -282,7 +282,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
-|**Test Case ID**           |8                                                        |
+|**Test Case ID**           |10                                                        |
 |**Test Case Description**  |Test if the artist can manage/delete the artwork uploaded.|
 |**Test Scenario**          |Verify if the user (artist) can delete his artwork.|
 |**Pre-requisites**         |User should be already registered. User should have uploaded an artwork.                        |
@@ -300,7 +300,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
-|**Test Case ID**           |9                                                        |
+|**Test Case ID**           |11                                                        |
 |**Test Case Description**  |Test the search functionality.|
 |**Test Scenario**          |Verify if the user (artist) can search for an artwork.|
 |**Pre-requisites**         |User should be already registered.                        |
@@ -318,7 +318,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
-|**Test Case ID**           |9                                                        |
+|**Test Case ID**           |12                                                       |
 |**Test Case Description**  |Test the search functionality.|
 |**Test Scenario**          |Verify if the user (artist) can search for an artwork that is not available|
 |**Pre-requisites**         |User should be already registered.                        |
@@ -336,7 +336,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
-|**Test Case ID**           |10                                                        |
+|**Test Case ID**           |13                                                        |
 |**Test Case Description**  |Test the favorites feature.|
 |**Test Scenario**          |Verify if the user (artist) can like or add an artwork to favorites.|
 |**Pre-requisites**         |User should be already registered.                        |
@@ -354,7 +354,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
-|**Test Case ID**           |11                                                        |
+|**Test Case ID**           |14                                                        |
 |**Test Case Description**  |Test the favorites feature.|
 |**Test Scenario**          |Verify if the user (artist) can remove an artwork from favorites.|
 |**Pre-requisites**         |User should be already registered. User should have at least one artwork in the favorites.                       |
@@ -372,7 +372,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
-|**Test Case ID**           |12                                                        |
+|**Test Case ID**           |15                                                        |
 |**Test Case Description**  |Test the messaging functionality.|
 |**Test Scenario**          |Verify if the user can send a message to the artist of an artwork.|
 |**Pre-requisites**         |User should be already registered                        |
@@ -392,7 +392,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 
 |||
 |---------------------------|---------------------------------------------------------|
-|**Test Case ID**           |13                                                        |
+|**Test Case ID**           |16                                                        |
 |**Test Case Description**  |Test the payments functionality.|
 |**Test Scenario**          |Verify if the user can purchase an artwork.|
 |**Pre-requisites**         |User should be already registered                        |
@@ -407,4 +407,25 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |3     |Click on "Checkout Now" button.                |It should show the Payment dialog box.                           |As expected    |Pass|
 |4     |Enter the email, name and address and then click on "Payment info" button.                          |It should navigate to the credit/debit card details section. |As expected    |Pass|
 |5     |Enter the card details and then click on "Pay" button.                         |It should show a message saying payment is successful. |As expected    |Pass|
+
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |17                                                        |
+|**Test Case Description**  |Test the My Orders page|
+|**Test Scenario**          |Verify if the user can verify My Orders page after successfully placing an order|
+|**Pre-requisites**         |User should be already registered  and made a purchase                      |
+|**Test data**              |{Username, Password} = {ajay, 123}|
+|**Test Case Type**         | General working case                                                  |
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Login using an account                |User should be logged in                                     |As expected    |Pass|
+|2     |Click on the user icon in the header and then click on "My Orders"  |The site should navigate to the my orders page   |As expected    |Pass|
+|3     |User should be able to see all the purchases  |Each order with Order ID, Price and Order date  should be displayed |As expected    |Pass|
+
+
+
 
