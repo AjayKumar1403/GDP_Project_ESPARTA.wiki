@@ -21,6 +21,9 @@
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/b17ab81a-8fdc-46cb-a2cc-f05ef29fb340)
 
   * The body of the home page contains the artwork.
+    
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/f4a93716-e43e-41ae-b386-58f12f7d9cde)
+
   * The footer of the home page contains about ESPARTA, links to "MY PROFILE" and contact details.
 
 * **Register:**
