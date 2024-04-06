@@ -73,9 +73,31 @@
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/a3450c45-4490-4fae-817e-46f3390df7ef)
     
-  * If updated any details, click on "SUBMIT" button.
+  * If updated any details, click on "SUBMIT" button. It saves all the updates.
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/9066bbf3-1486-42dd-804d-86f6b3d851d6)
+
+***
+* **Upload artwork:**
+  * Click on the user icon in the header and then click on "ADD PRODUCT"
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/08f81082-ba43-4d52-8b79-242744578066)
+
+  * It navigates to the add-product page
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/3a71d8b9-a93b-42fe-a6f4-1837b03db80b)
+
+  * Fill in the details "Art Name", "Art Description", "Art Price", "Art Category" and choose the art images. Click on submit button. It should display a message "saved success.".
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/e48597f2-fcef-43ce-a2c5-8bc699b0a847)
+
+  * To check the artwork uploaded, click on the user icon in the header and then click on "MY ARTS".
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/7f8efbdd-0004-4025-83e9-8b079ad14690)
+
+  * Then it navigates to the my-arts page, where all the artworks uploaded by the user are displayed.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/afacba54-8e77-4ab9-9d1a-34e7cebc2099)
 
 *** 
 * **Search feature:**
@@ -83,9 +105,16 @@
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/d9569e5e-fb07-4d21-a35a-ac3ea4eafc9a)
 
+***
+* **Purchase functionality:**
+
+
+
+
+
 *** 
 * **Favorites feature:**
-  * To add an artwork to favorites, click on the heart icon of any artwork.
+  * To add an artwork to favorites, click on the heart icon (gray color) of any artwork.
     
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/b6c0f81b-890b-41a2-982a-7477de192ffc)
 
@@ -93,5 +122,17 @@
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/602bbf36-ad43-4300-8251-716cd6078532)
 
+  * To see the favorites, click on the user icon in the header and then click on "FAVORITES".
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/8519fa70-5137-4331-9429-82babc5d8949) </br>
+
+  * Then it navigates to the favorites page.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/8a9a6d9f-8fd2-4ca9-8a1d-ad8708c9814d)
+
+  * To remove an artwork from favorites, click on the red heart symbol of the artwork. The heart symbols turns gray color and the item is removed from the favorites.
+
+***
 * 
+
 
