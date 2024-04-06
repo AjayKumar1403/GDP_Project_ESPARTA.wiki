@@ -383,9 +383,8 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
 |1     |Login using the account (Vishnu01)               |User should be logged in as Vishnu01                                     |As expected    |Pass|
 |2     |Click on any artwork  |The site should navigate to the artwork details page.   |As expected    |Pass|
-|3     |Click on "Checkout Now" button.                |It should show the Payment dialog box.                           |As expected    |Pass|
-|4     |Enter the email, name and address and then click on "Payment info" button.                          |It should navigate to the credit/debit card details section. |As expected    |Pass|
-|5     |Enter the card details and then click on "Pay" button.                         |It should show a message saying payment is successful. |As expected    |Pass|
+|3     |Click on "Checkout Now" button.                |It should navigate to the checkout page.                           |As expected    |Pass|
+|4     |Enter the name, address and the card information and then click on "Place Order" button.                         |It should show a message saying "Order placed successfully!". |As expected    |Pass|
 
 ***
 
