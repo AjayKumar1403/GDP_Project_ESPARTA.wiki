@@ -62,7 +62,7 @@
   * Navigate to the profile page using any one of the following:
     * Header: Click on the user icon and then click on "MY PROFILE"
       
-      ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/61897ea9-baef-4b99-8936-6660ca256a87)
+      ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/99136d20-966d-41c3-89fa-1d2f4a3d8289)
 
     * Footer: Click on "MY ACCOUNT".
 
@@ -81,7 +81,7 @@
 * **Upload artwork:**
   * Click on the user icon in the header and then click on "ADD PRODUCT"
 
-    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/08f81082-ba43-4d52-8b79-242744578066)
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/3c3182c4-312f-4b07-a214-a881046e29fe)
 
   * It navigates to the add-product page
 
@@ -93,7 +93,7 @@
 
   * To check the artwork uploaded, click on the user icon in the header and then click on "MY ARTS".
 
-    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/7f8efbdd-0004-4025-83e9-8b079ad14690)
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/eb34a1c7-b346-4f7c-bedf-d9ef98775e55)
 
   * Then it navigates to the my-arts page, where all the artworks uploaded by the user are displayed.
 
@@ -124,7 +124,7 @@
 
   * To see the favorites, click on the user icon in the header and then click on "FAVORITES".
 
-    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/8519fa70-5137-4331-9429-82babc5d8949) </br>
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/ea57a611-d800-4713-882f-4d32941dd99a) </br>
 
   * Then it navigates to the favorites page.
 
