@@ -107,6 +107,19 @@
 
 ***
 * **Purchase functionality:**
+  * Click on the desired artwork.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/80ed90c9-3331-47ad-aec8-52e27f283042)
+
+  * It navigates to the product details page. In the product details page, click on "Checkout Now" button.
+    
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/18064ab2-286b-4911-b113-6b9e8e632765)
+
+  * It navigates to the checkout page. In the page, enter the name, address and the card information and then click on "Place Order" button. It displays a message "Order placed successfully!".
+    
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/a72a27cc-368b-4851-b136-736556fe6516)
+
+
 
 
 
