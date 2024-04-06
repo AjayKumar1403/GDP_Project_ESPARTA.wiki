@@ -109,6 +109,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |**Test Scenario**          |Verify if a new user can be able to create a new account.|
 |**Pre-requisites**||
 |**Test data**||
+|**Test Case Type**           |General working case                                                       |
 
 
 |Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
@@ -128,6 +129,8 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |**Test Scenario**          |Verify if an existing user can register for a new account with existing credentials.|
 |**Pre-requisites**         |User should be already registered                        |
 |**Test data**              |{Username, Password} = {Vishnu01, s560446}|
+|**Test Case Type**         |Error case                                                       |
+
 
 
 |Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
@@ -147,6 +150,7 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |**Test Scenario**          |Verify that, upon entering valid Username and password, the user can login.|
 |**Pre-requisites**         |User should be already registered                        |
 |**Test data**              |{Username, Password} = {ajay, 123}|
+|**Test Case Type**         |General working case                                                  |
 
 
 |Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
@@ -157,6 +161,46 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |4     |Click on Submit                          |User should be logged in successfully. |As expected    |Pass|
 
 ***
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |3                                                        |
+|**Test Case Description**  |Test the “login” functionality.|
+|**Test Scenario**          |Verify that, upon entering valid Username and wrong password, the user gets an error message.|
+|**Pre-requisites**         |User should be already registered                        |
+|**Test data**              |{Username, Password} = {ajay, 1234}|
+|**Test Case Type**         |Error case                                                  |
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Navigate to localhost:3000                |Site should open                                     |As expected    |Pass|
+|2     |Click on the login button in the header   |The site should navigate to the login/sign-up page   |As expected    |Pass|
+|3     |Enter Username & Password                |Credentials can be entered                           |As expected    |Pass|
+|4     |Click on Submit                          |User should get  an error message "Password wrong" |As expected    |Pass|
+
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |3                                                        |
+|**Test Case Description**  |Test the “login” functionality.|
+|**Test Scenario**          |Verify that, upon entering Wrong Username and valid password, the user gets an error message.|
+|**Pre-requisites**         |User should be already registered                        |
+|**Test data**              |{Username, Password} = {ajayyy, 123}|
+|**Test Case Type**         | Error case                                                  |
+
+
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Navigate to localhost:3000                |Site should open                                     |As expected    |Pass|
+|2     |Click on the login button in the header   |The site should navigate to the login/sign-up page   |As expected    |Pass|
+|3     |Enter Username & Password                |Credentials can be entered                           |As expected    |Pass|
+|4     |Click on Submit                          |User should get error message "User not found" |As expected    |Pass|
+
+***
+
 
 |||
 |---------------------------|---------------------------------------------------------|
