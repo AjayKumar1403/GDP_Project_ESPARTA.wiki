@@ -427,5 +427,20 @@ References: Functional Requirements Document (FReD) for ESPARTA.
 |3     |User should be able to see all the purchases  |Each order with Order ID, Price and Order date  should be displayed |As expected    |Pass|
 
 
+***
+
+|||
+|---------------------------|---------------------------------------------------------|
+|**Test Case ID**           |18                                                       |
+|**Test Case Description**  |Test the Ratings feature |
+|**Test Scenario**          |Verify if the user can rate the product |
+|**Pre-requisites**         |User should be already registered                    |
+|**Test data**              |{Username, Password} = {ajay, 123}|
+|**Test Case Type**         | General working case                                                  |
 
 
+|Step #|Step details                              |Expected results                                     |Actual results |Pass/Fail/Not executed/Suspended|
+|:-:   |------------------------------------------|-----------------------------------------------------|:-:            |:-:|
+|1     |Login using the account               |User should be logged in                                      |As expected    |Pass|
+|2     |Click on any artwork  |The site should navigate to the artwork details page, where it has ratings section.   |As expected    |Pass|
+|3     |Provide the rating on a scale of 1 to 5 and then click on "Submit Rating" button.    |It should display the message "Rating submitted successfully!" and also the Average Rating has to be updated. |As expected        |Pass|
