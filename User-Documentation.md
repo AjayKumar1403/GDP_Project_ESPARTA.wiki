@@ -77,4 +77,13 @@
 
     ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/9066bbf3-1486-42dd-804d-86f6b3d851d6)
 
-***
+*** 
+* **Search feature:**
+  * Click on the search bar in the header and then type the keywords to search for. And click on the search icon. It displays the search results.
+
+    ![image](https://github.com/AjayKumar1403/GDP_Project_ESPARTA/assets/119522543/d9569e5e-fb07-4d21-a35a-ac3ea4eafc9a)
+
+*** 
+
+
+
