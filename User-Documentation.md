@@ -12,4 +12,8 @@
   9. In the terminal, use the command: `cd react-app` and press `Enter` key.
   10. Run the command `npm i` and press `Enter` key and wait for the installation to complete.
   11. Run the command `npm start`. The app opens up in a browser window.
-  12. The page provides options to login or signup. Upon successful login, it redirects to Home page and thereafter, one can continue using or testing the application.
+
+***
+## **Buyer guide:**
+* **Home page:**
+  * When the application is launched, the home page is visible. In the top of the header, it contains the logo, search bar, search icon and user menu. In the second line of the header, we have the tabs that depict the categories we have. They are "HOME", "PAINTINGS", "POTRAITS", "COLLAGES", "OIL PAINTS", and "ABSTRACT PAINTS".
